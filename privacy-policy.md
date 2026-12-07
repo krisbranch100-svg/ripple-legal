@@ -1,6 +1,6 @@
 Privacy Policy
 Ripple
-Last updated: April 16, 2026
+Last updated: December 7, 2026
 
 Overview
 Ripple is a community app that lets users upload historical photos and pin them to a map. We take your privacy seriously and are committed to being transparent about what data we collect and how we use it.
@@ -14,6 +14,9 @@ Location data
 Ripple uses your device's location to show nearby historical photos and to help you pin photos to their correct location. Location is only accessed while you are using the app.
 Usage data
 We collect basic usage information (such as which features you use) to improve the app. This data is not sold to third parties.
+
+Camera and face data
+Ripple uses only your device's rear camera. Ripple does not use the TrueDepth camera or ARKit face tracking, and it does not collect, store or share any face data. The augmented-reality software built into the app includes a face-tracking mode; Ripple never turns it on.
 
 How We Use Your Data
 
@@ -45,4 +48,4 @@ We may update this policy from time to time. Continued use of the app after chan
 
 Contact
 If you have questions about this privacy policy or your data, contact us at:
-mrbubbaroo@gmail.comProgress1 of 1Draft App Store listing copy (name, subtitle, description, keywords)Working foldersDocumentsInstructions · CLAUDE.mdRipple_Privacy_Policy.mdRipple_AppStore_Listing.mdtimescope_demo.htmlTimescope_Facebook_Posts.mdtimescope2ScratchpadContextConnectorsWeb searchSkillspptx
+rippletimemap@gmail.com
